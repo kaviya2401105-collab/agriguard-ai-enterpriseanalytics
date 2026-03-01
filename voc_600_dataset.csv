@@ -1,0 +1,601 @@
+VOC,Temperature,Humidity,SoilMoisture,LightIntensity,Disease
+141,29,64,45,721,Healthy
+150,29,56,53,724,Healthy
+164,29,53,42,801,Healthy
+92,30,51,46,807,Healthy
+127,26,50,46,707,Healthy
+111,29,61,51,708,Healthy
+131,28,65,49,839,Healthy
+151,31,68,46,704,Healthy
+153,25,52,39,700,Healthy
+96,29,58,41,667,Healthy
+93,25,63,52,658,Healthy
+179,29,51,54,741,Healthy
+149,31,61,42,824,Healthy
+124,30,66,38,699,Healthy
+93,26,55,44,653,Healthy
+143,29,67,46,811,Healthy
+163,30,53,48,744,Healthy
+137,31,57,48,839,Healthy
+129,29,65,47,731,Healthy
+142,26,62,43,806,Healthy
+104,29,50,41,658,Healthy
+177,25,61,42,712,Healthy
+100,27,66,42,812,Healthy
+124,25,54,44,690,Healthy
+117,31,58,42,661,Healthy
+123,25,65,39,748,Healthy
+133,30,52,35,750,Healthy
+136,30,52,35,654,Healthy
+179,31,63,41,676,Healthy
+98,31,64,44,773,Healthy
+166,27,56,51,701,Healthy
+93,30,54,41,792,Healthy
+132,29,53,47,809,Healthy
+160,27,68,36,819,Healthy
+134,30,55,46,693,Healthy
+173,30,60,41,839,Healthy
+90,25,69,47,652,Healthy
+159,27,58,39,700,Healthy
+133,31,58,54,762,Healthy
+151,25,69,46,688,Healthy
+91,27,66,39,762,Healthy
+145,25,66,36,779,Healthy
+143,31,54,35,778,Healthy
+108,30,51,46,809,Healthy
+159,31,53,45,833,Healthy
+106,31,55,39,765,Healthy
+159,30,60,50,793,Healthy
+162,28,55,50,742,Healthy
+92,28,53,53,739,Healthy
+156,31,68,54,745,Healthy
+160,28,58,35,817,Healthy
+128,26,57,35,660,Healthy
+146,25,67,44,748,Healthy
+96,28,65,50,709,Healthy
+91,25,65,46,846,Healthy
+126,27,58,43,748,Healthy
+108,27,69,35,801,Healthy
+164,25,57,38,815,Healthy
+173,30,52,50,748,Healthy
+114,29,67,48,731,Healthy
+155,30,52,50,838,Healthy
+130,28,50,38,682,Healthy
+103,29,65,54,777,Healthy
+97,31,52,51,777,Healthy
+122,28,68,48,807,Healthy
+127,30,62,53,831,Healthy
+97,27,51,35,677,Healthy
+153,25,54,50,796,Healthy
+93,27,66,51,821,Healthy
+119,29,63,40,748,Healthy
+126,29,66,48,830,Healthy
+149,25,69,35,716,Healthy
+107,25,59,37,753,Healthy
+135,26,64,36,776,Healthy
+116,26,51,51,753,Healthy
+122,25,60,50,688,Healthy
+131,31,52,52,802,Healthy
+113,29,56,38,822,Healthy
+109,25,57,48,793,Healthy
+103,28,68,49,741,Healthy
+155,31,68,51,829,Healthy
+131,30,64,45,837,Healthy
+97,29,61,46,654,Healthy
+157,30,62,54,743,Healthy
+136,27,57,54,793,Healthy
+102,26,59,53,794,Healthy
+152,27,54,43,789,Healthy
+90,26,50,49,683,Healthy
+137,25,57,47,766,Healthy
+90,29,56,39,671,Healthy
+156,28,65,53,735,Healthy
+146,29,63,39,696,Healthy
+151,28,54,46,793,Healthy
+179,26,65,41,749,Healthy
+122,30,54,44,718,Healthy
+123,28,59,53,835,Healthy
+90,29,62,38,665,Healthy
+113,31,51,51,777,Healthy
+121,27,69,46,827,Healthy
+124,28,50,35,838,Healthy
+140,27,54,46,716,Healthy
+154,25,57,44,692,Healthy
+133,29,62,46,744,Healthy
+135,26,68,52,684,Healthy
+176,25,57,44,739,Healthy
+123,27,58,41,845,Healthy
+147,29,67,47,724,Healthy
+118,28,53,44,750,Healthy
+162,27,66,37,685,Healthy
+171,25,56,39,661,Healthy
+144,29,52,43,679,Healthy
+106,25,69,50,735,Healthy
+102,27,68,51,749,Healthy
+101,29,58,53,725,Healthy
+98,31,63,54,732,Healthy
+105,29,54,37,789,Healthy
+114,28,53,50,706,Healthy
+128,29,59,41,791,Healthy
+94,27,60,45,795,Healthy
+165,25,59,46,794,Healthy
+96,30,62,42,819,Healthy
+98,26,51,39,678,Healthy
+126,30,68,42,758,Healthy
+154,30,69,51,720,Healthy
+178,29,53,38,719,Healthy
+120,27,61,41,740,Healthy
+163,26,68,41,775,Healthy
+156,29,62,52,775,Healthy
+147,28,57,43,816,Healthy
+90,27,62,51,802,Healthy
+145,25,55,40,707,Healthy
+133,29,62,49,798,Healthy
+169,30,60,39,813,Healthy
+108,28,67,49,698,Healthy
+103,31,50,37,793,Healthy
+176,25,60,46,723,Healthy
+105,30,61,42,771,Healthy
+125,26,57,52,677,Healthy
+130,28,66,43,810,Healthy
+173,29,65,47,695,Healthy
+124,29,55,52,764,Healthy
+158,31,51,44,705,Healthy
+119,26,62,39,768,Healthy
+122,30,50,52,826,Healthy
+100,29,66,47,810,Healthy
+90,29,65,40,846,Healthy
+94,30,52,39,702,Healthy
+126,26,59,53,794,Healthy
+174,30,58,48,650,Healthy
+140,29,62,38,839,Healthy
+154,25,57,36,741,Healthy
+161,31,51,37,772,Healthy
+139,28,50,46,782,Healthy
+146,25,65,49,800,Healthy
+168,29,63,36,724,Healthy
+140,31,55,36,687,Healthy
+139,26,67,49,740,Healthy
+140,31,51,54,815,Healthy
+177,31,59,53,730,Healthy
+94,29,53,44,833,Healthy
+106,26,66,54,718,Healthy
+123,30,51,47,775,Healthy
+132,27,68,49,800,Healthy
+144,31,60,50,657,Healthy
+93,28,52,37,804,Healthy
+121,26,68,53,670,Healthy
+94,26,59,40,650,Healthy
+94,25,61,48,683,Healthy
+138,30,62,43,675,Healthy
+136,25,64,45,712,Healthy
+137,29,66,38,650,Healthy
+97,25,52,54,696,Healthy
+145,30,63,48,779,Healthy
+115,30,68,41,652,Healthy
+112,30,60,49,667,Healthy
+127,27,68,49,841,Healthy
+178,31,54,44,688,Healthy
+146,25,56,46,674,Healthy
+106,29,69,38,787,Healthy
+156,25,62,52,760,Healthy
+175,26,64,42,817,Healthy
+172,26,58,39,655,Healthy
+141,26,51,47,847,Healthy
+122,29,55,40,761,Healthy
+93,30,60,43,780,Healthy
+120,29,53,40,715,Healthy
+173,28,60,38,728,Healthy
+95,30,66,40,828,Healthy
+151,25,51,49,785,Healthy
+115,27,62,46,782,Healthy
+159,26,53,53,669,Healthy
+101,31,50,48,713,Healthy
+127,29,60,38,726,Healthy
+92,25,55,52,659,Healthy
+94,31,59,46,779,Healthy
+102,26,69,35,712,Healthy
+162,25,58,45,792,Healthy
+113,30,52,51,718,Healthy
+151,28,61,52,727,Healthy
+164,25,51,46,684,Healthy
+250,35,82,65,654,Leaf Spot
+263,33,77,59,554,Leaf Spot
+332,32,84,58,638,Leaf Spot
+291,30,76,62,621,Leaf Spot
+288,35,77,60,646,Leaf Spot
+272,30,83,71,602,Leaf Spot
+300,32,80,60,616,Leaf Spot
+256,32,82,64,564,Leaf Spot
+278,30,78,61,587,Leaf Spot
+306,30,79,55,635,Leaf Spot
+315,31,79,64,646,Leaf Spot
+287,34,78,67,564,Leaf Spot
+278,34,78,66,679,Leaf Spot
+276,32,77,58,585,Leaf Spot
+275,32,79,74,560,Leaf Spot
+323,35,80,62,572,Leaf Spot
+296,31,84,67,653,Leaf Spot
+311,31,83,55,660,Leaf Spot
+309,32,78,70,617,Leaf Spot
+254,34,82,64,641,Leaf Spot
+280,31,83,73,578,Leaf Spot
+327,30,80,65,550,Leaf Spot
+295,34,79,68,606,Leaf Spot
+250,35,81,73,692,Leaf Spot
+270,30,79,63,606,Leaf Spot
+275,30,77,74,574,Leaf Spot
+339,32,80,56,684,Leaf Spot
+331,32,76,71,677,Leaf Spot
+292,32,77,61,637,Leaf Spot
+282,30,80,72,598,Leaf Spot
+320,30,78,63,697,Leaf Spot
+335,33,82,71,620,Leaf Spot
+250,34,81,73,672,Leaf Spot
+305,32,75,67,579,Leaf Spot
+265,32,76,55,627,Leaf Spot
+296,31,76,71,663,Leaf Spot
+343,35,77,58,678,Leaf Spot
+257,34,81,61,680,Leaf Spot
+281,31,84,73,659,Leaf Spot
+283,33,75,72,684,Leaf Spot
+342,30,83,57,621,Leaf Spot
+303,30,79,57,600,Leaf Spot
+346,33,82,56,584,Leaf Spot
+345,35,82,68,693,Leaf Spot
+317,33,79,68,604,Leaf Spot
+297,31,81,64,556,Leaf Spot
+282,34,77,70,674,Leaf Spot
+268,33,76,56,678,Leaf Spot
+296,34,78,65,679,Leaf Spot
+316,33,78,59,586,Leaf Spot
+287,35,83,56,602,Leaf Spot
+293,32,78,66,573,Leaf Spot
+330,31,82,68,677,Leaf Spot
+345,30,76,73,563,Leaf Spot
+258,31,83,61,571,Leaf Spot
+253,31,84,67,647,Leaf Spot
+336,34,80,72,677,Leaf Spot
+334,31,78,63,583,Leaf Spot
+266,34,83,60,671,Leaf Spot
+325,34,84,60,647,Leaf Spot
+261,34,83,61,687,Leaf Spot
+294,30,84,68,613,Leaf Spot
+251,33,80,65,600,Leaf Spot
+302,33,77,65,589,Leaf Spot
+260,33,75,61,603,Leaf Spot
+347,35,80,59,605,Leaf Spot
+282,31,78,69,697,Leaf Spot
+332,32,78,65,630,Leaf Spot
+311,32,76,63,622,Leaf Spot
+322,30,75,65,653,Leaf Spot
+291,30,81,57,680,Leaf Spot
+293,32,80,56,561,Leaf Spot
+268,34,75,71,623,Leaf Spot
+306,30,82,73,557,Leaf Spot
+344,34,75,59,667,Leaf Spot
+329,35,82,72,638,Leaf Spot
+261,32,84,63,658,Leaf Spot
+275,31,81,71,575,Leaf Spot
+334,35,84,61,563,Leaf Spot
+328,34,81,63,664,Leaf Spot
+297,31,81,72,665,Leaf Spot
+288,32,76,64,652,Leaf Spot
+266,35,82,57,657,Leaf Spot
+309,34,76,57,586,Leaf Spot
+292,31,81,66,588,Leaf Spot
+264,30,78,67,565,Leaf Spot
+291,33,76,57,583,Leaf Spot
+279,32,81,67,690,Leaf Spot
+267,32,81,68,578,Leaf Spot
+311,30,79,66,565,Leaf Spot
+305,33,83,64,652,Leaf Spot
+333,34,75,71,552,Leaf Spot
+294,35,82,72,617,Leaf Spot
+267,35,79,70,622,Leaf Spot
+264,30,83,58,689,Leaf Spot
+308,31,79,59,673,Leaf Spot
+319,35,82,65,611,Leaf Spot
+326,31,83,61,601,Leaf Spot
+253,32,82,74,642,Leaf Spot
+312,35,79,73,659,Leaf Spot
+323,32,76,63,552,Leaf Spot
+255,34,79,69,558,Leaf Spot
+348,33,84,71,610,Leaf Spot
+284,31,76,71,552,Leaf Spot
+281,32,80,67,669,Leaf Spot
+338,30,78,68,650,Leaf Spot
+347,32,83,57,672,Leaf Spot
+341,34,83,57,625,Leaf Spot
+291,30,82,59,688,Leaf Spot
+308,31,82,69,587,Leaf Spot
+321,32,79,70,639,Leaf Spot
+267,35,79,70,577,Leaf Spot
+318,34,75,72,589,Leaf Spot
+294,35,77,57,605,Leaf Spot
+289,31,82,67,582,Leaf Spot
+255,32,82,55,608,Leaf Spot
+308,30,83,64,649,Leaf Spot
+312,32,80,61,682,Leaf Spot
+294,31,83,73,580,Leaf Spot
+272,31,84,65,588,Leaf Spot
+280,31,78,56,626,Leaf Spot
+342,33,81,56,562,Leaf Spot
+295,32,75,63,566,Leaf Spot
+344,31,82,67,619,Leaf Spot
+332,35,81,64,612,Leaf Spot
+277,33,79,58,697,Leaf Spot
+345,33,76,58,566,Leaf Spot
+261,35,75,64,667,Leaf Spot
+314,35,84,72,599,Leaf Spot
+263,34,78,57,674,Leaf Spot
+325,34,75,60,660,Leaf Spot
+328,32,84,56,578,Leaf Spot
+253,30,77,67,588,Leaf Spot
+264,34,78,56,633,Leaf Spot
+271,32,77,71,675,Leaf Spot
+305,33,79,69,650,Leaf Spot
+308,33,80,73,680,Leaf Spot
+250,31,80,69,613,Leaf Spot
+274,33,76,69,576,Leaf Spot
+321,33,83,71,642,Leaf Spot
+302,32,76,74,680,Leaf Spot
+342,33,79,57,697,Leaf Spot
+295,30,81,71,675,Leaf Spot
+333,33,83,60,612,Leaf Spot
+335,35,79,56,637,Leaf Spot
+321,32,75,62,570,Leaf Spot
+267,35,76,68,644,Leaf Spot
+287,32,83,55,651,Leaf Spot
+290,32,80,73,637,Leaf Spot
+290,30,83,68,629,Leaf Spot
+403,37,83,70,546,Powdery Mildew
+351,32,80,78,526,Powdery Mildew
+375,37,86,71,552,Powdery Mildew
+395,33,81,84,555,Powdery Mildew
+393,32,87,80,510,Powdery Mildew
+416,34,85,78,455,Powdery Mildew
+381,32,81,81,457,Powdery Mildew
+399,35,83,83,560,Powdery Mildew
+356,34,83,73,583,Powdery Mildew
+407,37,89,84,452,Powdery Mildew
+390,35,89,83,461,Powdery Mildew
+361,36,88,82,571,Powdery Mildew
+368,37,83,82,585,Powdery Mildew
+402,34,81,75,595,Powdery Mildew
+371,36,87,78,508,Powdery Mildew
+352,35,89,72,484,Powdery Mildew
+410,36,85,84,546,Powdery Mildew
+356,35,80,83,473,Powdery Mildew
+369,36,83,81,557,Powdery Mildew
+369,35,87,71,545,Powdery Mildew
+385,33,84,71,515,Powdery Mildew
+383,35,85,76,564,Powdery Mildew
+407,37,82,82,467,Powdery Mildew
+389,36,80,72,475,Powdery Mildew
+357,35,86,79,463,Powdery Mildew
+351,36,84,75,490,Powdery Mildew
+411,37,87,76,533,Powdery Mildew
+351,37,80,80,538,Powdery Mildew
+377,33,82,74,454,Powdery Mildew
+414,35,87,73,494,Powdery Mildew
+372,34,89,72,567,Powdery Mildew
+363,33,89,81,543,Powdery Mildew
+350,36,83,77,450,Powdery Mildew
+406,37,83,81,570,Powdery Mildew
+386,36,84,70,569,Powdery Mildew
+393,35,85,81,597,Powdery Mildew
+351,32,84,73,475,Powdery Mildew
+378,32,86,72,508,Powdery Mildew
+418,32,80,72,461,Powdery Mildew
+369,36,81,77,492,Powdery Mildew
+399,36,88,76,487,Powdery Mildew
+372,37,83,71,573,Powdery Mildew
+357,33,84,70,457,Powdery Mildew
+378,37,84,84,535,Powdery Mildew
+396,33,80,76,568,Powdery Mildew
+392,33,81,71,594,Powdery Mildew
+375,32,87,78,495,Powdery Mildew
+417,32,80,72,480,Powdery Mildew
+363,36,84,78,539,Powdery Mildew
+411,35,81,71,512,Powdery Mildew
+382,32,88,82,522,Powdery Mildew
+380,32,83,71,574,Powdery Mildew
+353,37,82,75,531,Powdery Mildew
+362,32,86,72,558,Powdery Mildew
+350,37,85,76,538,Powdery Mildew
+364,32,89,76,592,Powdery Mildew
+370,34,88,70,498,Powdery Mildew
+384,35,85,79,460,Powdery Mildew
+415,37,88,72,534,Powdery Mildew
+375,33,85,81,566,Powdery Mildew
+375,32,84,71,497,Powdery Mildew
+386,35,83,84,492,Powdery Mildew
+397,37,81,81,572,Powdery Mildew
+392,36,84,76,556,Powdery Mildew
+396,36,88,73,500,Powdery Mildew
+364,35,84,82,468,Powdery Mildew
+383,37,83,74,501,Powdery Mildew
+376,36,82,77,593,Powdery Mildew
+385,37,81,71,526,Powdery Mildew
+353,33,88,83,456,Powdery Mildew
+388,36,86,84,505,Powdery Mildew
+391,36,89,77,485,Powdery Mildew
+417,37,86,75,578,Powdery Mildew
+393,36,89,84,572,Powdery Mildew
+362,37,85,74,586,Powdery Mildew
+375,32,89,77,571,Powdery Mildew
+391,32,89,80,486,Powdery Mildew
+417,33,87,72,549,Powdery Mildew
+409,33,88,71,596,Powdery Mildew
+385,33,80,76,518,Powdery Mildew
+396,32,82,81,568,Powdery Mildew
+370,32,85,74,592,Powdery Mildew
+384,35,86,80,587,Powdery Mildew
+406,37,88,71,513,Powdery Mildew
+384,36,81,72,491,Powdery Mildew
+388,32,80,80,473,Powdery Mildew
+409,37,82,73,551,Powdery Mildew
+391,36,83,77,546,Powdery Mildew
+385,34,88,77,546,Powdery Mildew
+419,32,86,73,462,Powdery Mildew
+398,35,81,81,454,Powdery Mildew
+393,34,84,77,499,Powdery Mildew
+416,37,89,72,535,Powdery Mildew
+419,33,86,81,451,Powdery Mildew
+384,33,86,83,565,Powdery Mildew
+357,37,89,73,526,Powdery Mildew
+380,32,86,79,570,Powdery Mildew
+404,35,80,81,585,Powdery Mildew
+352,37,86,81,564,Powdery Mildew
+354,35,87,77,557,Powdery Mildew
+414,32,84,73,599,Powdery Mildew
+381,32,84,81,487,Powdery Mildew
+363,35,80,76,563,Powdery Mildew
+415,32,84,71,524,Powdery Mildew
+416,35,86,79,504,Powdery Mildew
+355,34,85,80,592,Powdery Mildew
+409,36,83,79,461,Powdery Mildew
+398,33,85,71,484,Powdery Mildew
+379,33,85,72,529,Powdery Mildew
+356,35,88,84,598,Powdery Mildew
+384,33,81,72,469,Powdery Mildew
+359,32,81,78,503,Powdery Mildew
+382,35,80,83,529,Powdery Mildew
+403,37,83,72,583,Powdery Mildew
+374,36,84,71,585,Powdery Mildew
+370,33,83,78,528,Powdery Mildew
+417,36,83,71,509,Powdery Mildew
+412,37,81,81,480,Powdery Mildew
+354,34,81,79,538,Powdery Mildew
+351,37,81,82,505,Powdery Mildew
+358,34,84,78,564,Powdery Mildew
+356,35,80,73,453,Powdery Mildew
+389,32,84,76,573,Powdery Mildew
+401,36,83,73,573,Powdery Mildew
+387,33,84,73,511,Powdery Mildew
+356,34,85,83,535,Powdery Mildew
+354,37,86,71,511,Powdery Mildew
+370,37,85,84,598,Powdery Mildew
+359,33,87,76,582,Powdery Mildew
+414,36,84,79,531,Powdery Mildew
+394,35,80,72,588,Powdery Mildew
+412,36,83,76,566,Powdery Mildew
+375,37,83,71,501,Powdery Mildew
+401,36,85,79,470,Powdery Mildew
+391,36,80,78,466,Powdery Mildew
+358,32,80,71,509,Powdery Mildew
+397,36,80,79,507,Powdery Mildew
+409,36,86,71,457,Powdery Mildew
+408,37,87,70,528,Powdery Mildew
+366,35,86,77,518,Powdery Mildew
+381,35,80,76,550,Powdery Mildew
+357,36,87,78,536,Powdery Mildew
+392,32,82,77,466,Powdery Mildew
+354,35,84,77,507,Powdery Mildew
+380,37,83,80,592,Powdery Mildew
+356,34,82,80,454,Powdery Mildew
+354,37,85,77,513,Powdery Mildew
+359,37,80,84,585,Powdery Mildew
+374,32,81,84,498,Powdery Mildew
+385,37,83,83,554,Powdery Mildew
+541,40,86,94,498,Blight
+510,41,86,90,362,Blight
+514,41,96,86,360,Blight
+429,40,85,92,495,Blight
+478,39,96,94,463,Blight
+441,37,88,89,381,Blight
+532,41,89,87,471,Blight
+451,39,91,91,361,Blight
+437,38,97,98,498,Blight
+545,41,92,98,484,Blight
+505,39,95,93,371,Blight
+511,38,97,86,351,Blight
+448,38,88,95,399,Blight
+514,40,87,91,437,Blight
+463,38,90,95,446,Blight
+422,40,90,87,372,Blight
+449,40,96,99,374,Blight
+547,38,92,94,493,Blight
+491,34,96,89,352,Blight
+523,36,94,86,359,Blight
+547,39,91,95,415,Blight
+531,38,93,88,435,Blight
+509,35,90,96,363,Blight
+540,35,89,93,369,Blight
+494,41,87,99,419,Blight
+475,36,89,94,481,Blight
+530,38,88,88,487,Blight
+443,39,87,94,386,Blight
+473,41,91,89,387,Blight
+423,37,93,97,369,Blight
+436,40,91,88,363,Blight
+422,41,89,94,404,Blight
+539,39,92,86,431,Blight
+479,36,85,99,459,Blight
+528,37,94,90,466,Blight
+519,41,87,97,443,Blight
+532,40,85,86,412,Blight
+535,34,95,96,396,Blight
+476,37,90,97,494,Blight
+423,37,95,99,396,Blight
+497,37,95,91,486,Blight
+509,41,89,93,410,Blight
+469,36,97,95,462,Blight
+513,39,90,97,430,Blight
+528,36,89,87,384,Blight
+465,35,87,89,442,Blight
+483,38,88,85,498,Blight
+493,41,89,88,419,Blight
+509,37,91,91,478,Blight
+443,34,88,90,390,Blight
+479,37,96,93,380,Blight
+503,41,93,88,457,Blight
+525,39,90,96,484,Blight
+433,41,94,90,455,Blight
+489,37,93,97,456,Blight
+503,35,94,95,370,Blight
+426,39,86,92,497,Blight
+539,41,93,89,407,Blight
+440,35,89,87,436,Blight
+468,36,87,93,434,Blight
+547,37,93,97,466,Blight
+546,35,93,91,435,Blight
+452,34,92,97,410,Blight
+517,37,94,95,435,Blight
+436,35,90,98,447,Blight
+484,35,89,89,351,Blight
+441,41,93,86,423,Blight
+517,41,87,97,435,Blight
+495,41,92,90,408,Blight
+518,41,87,99,398,Blight
+451,40,89,88,476,Blight
+487,39,88,90,492,Blight
+539,41,89,99,465,Blight
+511,39,95,97,407,Blight
+447,35,85,99,415,Blight
+463,34,94,88,355,Blight
+442,34,95,86,496,Blight
+470,36,92,96,423,Blight
+427,41,96,96,390,Blight
+504,41,91,93,396,Blight
+523,35,94,96,361,Blight
+549,40,87,97,352,Blight
+446,35,95,92,478,Blight
+427,38,96,95,450,Blight
+423,39,90,98,368,Blight
+451,34,96,95,395,Blight
+538,41,85,99,458,Blight
+538,38,89,98,362,Blight
+423,37,90,94,408,Blight
+547,36,89,93,480,Blight
+516,37,93,88,475,Blight
+428,37,90,86,483,Blight
+479,37,93,95,457,Blight
+527,34,89,92,480,Blight
+495,37,94,89,383,Blight
+460,36,86,94,424,Blight
+442,41,90,85,418,Blight
+527,36,95,87,382,Blight
+544,41,86,86,396,Blight
+543,34,92,91,436,Blight
